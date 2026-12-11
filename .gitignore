@@ -1,0 +1,7 @@
+# Local snapshots, AI logs, and OS junk (keep private / out of GitHub)
+/2026*.html
+/chat_record.md
+/.ai-bridge/
+/plans/
+.DS_Store
+Thumbs.db
