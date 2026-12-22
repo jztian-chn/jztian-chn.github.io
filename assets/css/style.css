@@ -521,6 +521,21 @@ img {
   gap: 12px;
 }
 
+.footer-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-stats {
+  font-variant-numeric: tabular-nums;
+}
+
+.footer-sep {
+  margin: 0 6px;
+  color: var(--border-strong);
+}
+
 .footer-actions {
   display: flex;
   align-items: center;
@@ -594,6 +609,7 @@ img {
   .inline-action,
   .pub-sep,
   .research-filter-hint,
+  .footer-stats,
   .footer-actions {
     display: none !important;
   }
